@@ -36,7 +36,6 @@ run from mLDm_MoP_workspace (installed copy):
 
 # ----------------------------------------------------------------------
 # ----------------------------------------------------------------------
-from __future__ import annotations
 
 from dataclasses import dataclass
 from fnmatch import fnmatchcase

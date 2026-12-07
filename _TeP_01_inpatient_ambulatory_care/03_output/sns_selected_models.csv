@@ -1,0 +1,4 @@
+problem,task,candidate,model,representation,params,primary_metric,mean,std,worst_fold,baseline_mean
+has_death,classification,RF | R3,RandomForest,R3_target_enc,"{""n_estimators"": 100, ""max_depth"": 15, ""min_samples_leaf"": 10, ""max_samples"": 0.5}",f1_macro,0.8382,0.0124,0.8168,0.4524
+inpatient_level,classification,RF | R3 | balanced,RandomForest,R3_target_enc,"{""n_estimators"": 100, ""max_depth"": 15, ""min_samples_leaf"": 10, ""max_samples"": 0.5, ""class_weight"": ""balanced""}",f1_macro,0.7545,0.0165,0.7258,0.2289
+num_inpatient_day,regression,RF | R3 | log_target,RandomForest,R3_target_enc,"{""n_estimators"": 100, ""max_depth"": 15, ""min_samples_leaf"": 10, ""max_samples"": 0.5, ""log_target"": true}",mae,33.8942,4.8101,42.2135,101.7873
