@@ -92,3 +92,11 @@ sns_selected_models.csv             modelo escolhido para cada alvo
 figures/                            gráficos usados no relatório
 sns_deployed_models.joblib          os três modelos finais
 _mLDm_00_sns_data_C_prediction.csv  previsões para o dataset C
+
+
+6. Alteração ao script de submissão
+-----------------------------------
+O script 02_code/_mLDm_xx_build_submission_zip_rev01.py fornecido não
+corria: a linha "from __future__ import annotations" vinha depois de
+BANNER = ..., o que dá SyntaxError. Apagámos só essa linha (no Python
+3.14 não faz falta). O resto do ficheiro está igual ao original.
